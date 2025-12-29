@@ -1,16 +1,26 @@
-## Hi there 👋
+# Olá, eu sou o Matheus Phillipy 👋
 
-<!--
-**Phillipy-Solutions/Phillipy-Solutions** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Profissional da área administrativa em transição para *Análise de Dados*.  
+Estudando *Power BI, *Excel* e SQL*, com foco em transformar dados em informação para tomada de decisão.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mim
+Sou formado em *Gestão de Recursos Humanos* e tenho experiência com rotinas administrativas, relatórios e organização de dados.  
+Atualmente, estou em transição para a área de tecnologia, iniciando a graduação em *Análise e Desenvolvimento de Sistemas*, onde venho aprendendo os fundamentos da área e direcionando meus estudos para **Análise de Dados*, unindo conhecimento de negócio e análise.
+
+---
+
+## Em aprendizado
+- DAX
+- Modelagem de dados
+- Visualização de dados
+- Power BI
+- Excel
+- SQL
+- Análise de Dados
+
+---
+
+## Contato
+- 💼 LinkedIn: https://www.linkedin.com/in/matheus-phillipy
